@@ -1,281 +1,209 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2869
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Monaco;}
-{\colortbl;\red255\green255\blue255;\red125\green123\blue133;\red25\green22\blue35;\red255\green255\blue255;
-\red252\green115\blue96;\red254\green219\blue112;\red164\green191\blue255;\red117\green255\blue242;}
-{\*\expandedcolortbl;;\cssrgb\c56471\c55686\c59216;\cssrgb\c12941\c11765\c18431;\cssrgb\c100000\c100000\c100000;
-\cssrgb\c100000\c53725\c45098;\cssrgb\c100000\c87843\c51373;\cssrgb\c70196\c80000\c100000;\cssrgb\c51373\c100000\c96078;}
-\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-\deftab720
-\pard\pardeftab720\partightenfactor0
+# names of hurricanes
+names = ['Cuba I', 'San Felipe II Okeechobee', 'Bahamas', 'Cuba II', 'CubaBrownsville', 'Tampico', 'Labor Day', 'New England', 'Carol', 'Janet', 'Carla', 'Hattie', 'Beulah', 'Camille', 'Edith', 'Anita', 'David', 'Allen', 'Gilbert', 'Hugo', 'Andrew', 'Mitch', 'Isabel', 'Ivan', 'Emily', 'Katrina', 'Rita', 'Wilma', 'Dean', 'Felix', 'Matthew', 'Irma', 'Maria', 'Michael']
 
-\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 # names of hurricanes\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 names\cf4 \strokec4  = [\cf6 \strokec6 'Cuba I'\cf4 \strokec4 , \cf6 \strokec6 'San Felipe II Okeechobee'\cf4 \strokec4 , \cf6 \strokec6 'Bahamas'\cf4 \strokec4 , \cf6 \strokec6 'Cuba II'\cf4 \strokec4 , \cf6 \strokec6 'CubaBrownsville'\cf4 \strokec4 , \cf6 \strokec6 'Tampico'\cf4 \strokec4 , \cf6 \strokec6 'Labor Day'\cf4 \strokec4 , \cf6 \strokec6 'New England'\cf4 \strokec4 , \cf6 \strokec6 'Carol'\cf4 \strokec4 , \cf6 \strokec6 'Janet'\cf4 \strokec4 , \cf6 \strokec6 'Carla'\cf4 \strokec4 , \cf6 \strokec6 'Hattie'\cf4 \strokec4 , \cf6 \strokec6 'Beulah'\cf4 \strokec4 , \cf6 \strokec6 'Camille'\cf4 \strokec4 , \cf6 \strokec6 'Edith'\cf4 \strokec4 , \cf6 \strokec6 'Anita'\cf4 \strokec4 , \cf6 \strokec6 'David'\cf4 \strokec4 , \cf6 \strokec6 'Allen'\cf4 \strokec4 , \cf6 \strokec6 'Gilbert'\cf4 \strokec4 , \cf6 \strokec6 'Hugo'\cf4 \strokec4 , \cf6 \strokec6 'Andrew'\cf4 \strokec4 , \cf6 \strokec6 'Mitch'\cf4 \strokec4 , \cf6 \strokec6 'Isabel'\cf4 \strokec4 , \cf6 \strokec6 'Ivan'\cf4 \strokec4 , \cf6 \strokec6 'Emily'\cf4 \strokec4 , \cf6 \strokec6 'Katrina'\cf4 \strokec4 , \cf6 \strokec6 'Rita'\cf4 \strokec4 , \cf6 \strokec6 'Wilma'\cf4 \strokec4 , \cf6 \strokec6 'Dean'\cf4 \strokec4 , \cf6 \strokec6 'Felix'\cf4 \strokec4 , \cf6 \strokec6 'Matthew'\cf4 \strokec4 , \cf6 \strokec6 'Irma'\cf4 \strokec4 , \cf6 \strokec6 'Maria'\cf4 \strokec4 , \cf6 \strokec6 'Michael'\cf4 \strokec4 ]\cb1 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # months of hurricanes\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 months\cf4 \strokec4  = [\cf6 \strokec6 'October'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'November'\cf4 \strokec4 , \cf6 \strokec6 'August'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'October'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'August'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'August'\cf4 \strokec4 , \cf6 \strokec6 'August'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'August'\cf4 \strokec4 , \cf6 \strokec6 'October'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'July'\cf4 \strokec4 , \cf6 \strokec6 'August'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'October'\cf4 \strokec4 , \cf6 \strokec6 'August'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'October'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'September'\cf4 \strokec4 , \cf6 \strokec6 'October'\cf4 \strokec4 ]\cb1 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # years of hurricanes\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 years\cf4 \strokec4  = [\cf5 \strokec5 1924\cf4 \strokec4 , \cf5 \strokec5 1928\cf4 \strokec4 , \cf5 \strokec5 1932\cf4 \strokec4 , \cf5 \strokec5 1932\cf4 \strokec4 , \cf5 \strokec5 1933\cf4 \strokec4 , \cf5 \strokec5 1933\cf4 \strokec4 , \cf5 \strokec5 1935\cf4 \strokec4 , \cf5 \strokec5 1938\cf4 \strokec4 , \cf5 \strokec5 1953\cf4 \strokec4 , \cf5 \strokec5 1955\cf4 \strokec4 , \cf5 \strokec5 1961\cf4 \strokec4 , \cf5 \strokec5 1961\cf4 \strokec4 , \cf5 \strokec5 1967\cf4 \strokec4 , \cf5 \strokec5 1969\cf4 \strokec4 , \cf5 \strokec5 1971\cf4 \strokec4 , \cf5 \strokec5 1977\cf4 \strokec4 , \cf5 \strokec5 1979\cf4 \strokec4 , \cf5 \strokec5 1980\cf4 \strokec4 , \cf5 \strokec5 1988\cf4 \strokec4 , \cf5 \strokec5 1989\cf4 \strokec4 , \cf5 \strokec5 1992\cf4 \strokec4 , \cf5 \strokec5 1998\cf4 \strokec4 , \cf5 \strokec5 2003\cf4 \strokec4 , \cf5 \strokec5 2004\cf4 \strokec4 , \cf5 \strokec5 2005\cf4 \strokec4 , \cf5 \strokec5 2005\cf4 \strokec4 , \cf5 \strokec5 2005\cf4 \strokec4 , \cf5 \strokec5 2005\cf4 \strokec4 , \cf5 \strokec5 2007\cf4 \strokec4 , \cf5 \strokec5 2007\cf4 \strokec4 , \cf5 \strokec5 2016\cf4 \strokec4 , \cf5 \strokec5 2017\cf4 \strokec4 , \cf5 \strokec5 2017\cf4 \strokec4 , \cf5 \strokec5 2018\cf4 \strokec4 ]\cb1 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # maximum sustained winds (mph) of hurricanes\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 max_sustained_winds\cf4 \strokec4  = [\cf5 \strokec5 165\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 185\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 190\cf4 \strokec4 , \cf5 \strokec5 185\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 180\cf4 \strokec4 , \cf5 \strokec5 165\cf4 \strokec4 , \cf5 \strokec5 165\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 180\cf4 \strokec4 , \cf5 \strokec5 185\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 165\cf4 \strokec4 , \cf5 \strokec5 180\cf4 \strokec4 , \cf5 \strokec5 175\cf4 \strokec4 , \cf5 \strokec5 160\cf4 \strokec4 ]\cb1 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # areas affected by each hurricane\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 areas_affected\cf4 \strokec4  = [[\cf6 \strokec6 'Central America'\cf4 \strokec4 , \cf6 \strokec6 'Mexico'\cf4 \strokec4 , \cf6 \strokec6 'Cuba'\cf4 \strokec4 , \cf6 \strokec6 'Florida'\cf4 \strokec4 , \cf6 \strokec6 'The Bahamas'\cf4 \strokec4 ], [\cf6 \strokec6 'Lesser Antilles'\cf4 \strokec4 , \cf6 \strokec6 'The Bahamas'\cf4 \strokec4 , \cf6 \strokec6 'United States East Coast'\cf4 \strokec4 , \cf6 \strokec6 'Atlantic Canada'\cf4 \strokec4 ], [\cf6 \strokec6 'The Bahamas'\cf4 \strokec4 , \cf6 \strokec6 'Northeastern United States'\cf4 \strokec4 ], [\cf6 \strokec6 'Lesser Antilles'\cf4 \strokec4 , \cf6 \strokec6 'Jamaica'\cf4 \strokec4 , \cf6 \strokec6 'Cayman Islands'\cf4 \strokec4 , \cf6 \strokec6 'Cuba'\cf4 \strokec4 , \cf6 \strokec6 'The Bahamas'\cf4 \strokec4 , \cf6 \strokec6 'Bermuda'\cf4 \strokec4 ], [\cf6 \strokec6 'The Bahamas'\cf4 \strokec4 , \cf6 \strokec6 'Cuba'\cf4 \strokec4 , \cf6 \strokec6 'Florida'\cf4 \strokec4 , \cf6 \strokec6 'Texas'\cf4 \strokec4 , \cf6 \strokec6 'Tamaulipas'\cf4 \strokec4 ], [\cf6 \strokec6 'Jamaica'\cf4 \strokec4 , \cf6 \strokec6 'Yucatn Peninsula'\cf4 \strokec4 ], [\cf6 \strokec6 'The Bahamas'\cf4 \strokec4 , \cf6 \strokec6 'Florida'\cf4 \strokec4 , \cf6 \strokec6 'Georgia'\cf4 \strokec4 , \cf6 \strokec6 'The Carolinas'\cf4 \strokec4 , \cf6 \strokec6 'Virginia'\cf4 \strokec4 ], [\cf6 \strokec6 'Southeastern United States'\cf4 \strokec4 , \cf6 \strokec6 'Northeastern United States'\cf4 \strokec4 , \cf6 \strokec6 'Southwestern Quebec'\cf4 \strokec4 ], [\cf6 \strokec6 'Bermuda'\cf4 \strokec4 , \cf6 \strokec6 'New England'\cf4 \strokec4 , \cf6 \strokec6 'Atlantic Canada'\cf4 \strokec4 ], [\cf6 \strokec6 'Lesser Antilles'\cf4 \strokec4 , \cf6 \strokec6 'Central America'\cf4 \strokec4 ], [\cf6 \strokec6 'Texas'\cf4 \strokec4 , \cf6 \strokec6 'Louisiana'\cf4 \strokec4 , \cf6 \strokec6 'Midwestern United States'\cf4 \strokec4 ], [\cf6 \strokec6 'Central America'\cf4 \strokec4 ], [\cf6 \strokec6 'The Caribbean'\cf4 \strokec4 , \cf6 \strokec6 'Mexico'\cf4 \strokec4 , \cf6 \strokec6 'Texas'\cf4 \strokec4 ], [\cf6 \strokec6 'Cuba'\cf4 \strokec4 , \cf6 \strokec6 'United States Gulf Coast'\cf4 \strokec4 ], [\cf6 \strokec6 'The Caribbean'\cf4 \strokec4 , \cf6 \strokec6 'Central America'\cf4 \strokec4 , \cf6 \strokec6 'Mexico'\cf4 \strokec4 , \cf6 \strokec6 'United States Gulf Coast'\cf4 \strokec4 ], [\cf6 \strokec6 'Mexico'\cf4 \strokec4 ], [\cf6 \strokec6 'The Caribbean'\cf4 \strokec4 , \cf6 \strokec6 'United States East coast'\cf4 \strokec4 ], [\cf6 \strokec6 'The Caribbean'\cf4 \strokec4 , \cf6 \strokec6 'Yucatn Peninsula'\cf4 \strokec4 , \cf6 \strokec6 'Mexico'\cf4 \strokec4 , \cf6 \strokec6 'South Texas'\cf4 \strokec4 ], [\cf6 \strokec6 'Jamaica'\cf4 \strokec4 , \cf6 \strokec6 'Venezuela'\cf4 \strokec4 , \cf6 \strokec6 'Central America'\cf4 \strokec4 , \cf6 \strokec6 'Hispaniola'\cf4 \strokec4 , \cf6 \strokec6 'Mexico'\cf4 \strokec4 ], [\cf6 \strokec6 'The Caribbean'\cf4 \strokec4 , \cf6 \strokec6 'United States East Coast'\cf4 \strokec4 ], [\cf6 \strokec6 'The Bahamas'\cf4 \strokec4 , \cf6 \strokec6 'Florida'\cf4 \strokec4 , \cf6 \strokec6 'United States Gulf Coast'\cf4 \strokec4 ], [\cf6 \strokec6 'Central America'\cf4 \strokec4 , \cf6 \strokec6 'Yucatn Peninsula'\cf4 \strokec4 , \cf6 \strokec6 'South Florida'\cf4 \strokec4 ], [\cf6 \strokec6 'Greater Antilles'\cf4 \strokec4 , \cf6 \strokec6 'Bahamas'\cf4 \strokec4 , \cf6 \strokec6 'Eastern United States'\cf4 \strokec4 , \cf6 \strokec6 'Ontario'\cf4 \strokec4 ], [\cf6 \strokec6 'The Caribbean'\cf4 \strokec4 , \cf6 \strokec6 'Venezuela'\cf4 \strokec4 , \cf6 \strokec6 'United States Gulf Coast'\cf4 \strokec4 ], [\cf6 \strokec6 'Windward Islands'\cf4 \strokec4 , \cf6 \strokec6 'Jamaica'\cf4 \strokec4 , \cf6 \strokec6 'Mexico'\cf4 \strokec4 , \cf6 \strokec6 'Texas'\cf4 \strokec4 ], [\cf6 \strokec6 'Bahamas'\cf4 \strokec4 , \cf6 \strokec6 'United States Gulf Coast'\cf4 \strokec4 ], [\cf6 \strokec6 'Cuba'\cf4 \strokec4 , \cf6 \strokec6 'United States Gulf Coast'\cf4 \strokec4 ], [\cf6 \strokec6 'Greater Antilles'\cf4 \strokec4 , \cf6 \strokec6 'Central America'\cf4 \strokec4 , \cf6 \strokec6 'Florida'\cf4 \strokec4 ], [\cf6 \strokec6 'The Caribbean'\cf4 \strokec4 , \cf6 \strokec6 'Central America'\cf4 \strokec4 ], [\cf6 \strokec6 'Nicaragua'\cf4 \strokec4 , \cf6 \strokec6 'Honduras'\cf4 \strokec4 ], [\cf6 \strokec6 'Antilles'\cf4 \strokec4 , \cf6 \strokec6 'Venezuela'\cf4 \strokec4 , \cf6 \strokec6 'Colombia'\cf4 \strokec4 , \cf6 \strokec6 'United States East Coast'\cf4 \strokec4 , \cf6 \strokec6 'Atlantic Canada'\cf4 \strokec4 ], [\cf6 \strokec6 'Cape Verde'\cf4 \strokec4 , \cf6 \strokec6 'The Caribbean'\cf4 \strokec4 , \cf6 \strokec6 'British Virgin Islands'\cf4 \strokec4 , \cf6 \strokec6 'U.S. Virgin Islands'\cf4 \strokec4 , \cf6 \strokec6 'Cuba'\cf4 \strokec4 , \cf6 \strokec6 'Florida'\cf4 \strokec4 ], [\cf6 \strokec6 'Lesser Antilles'\cf4 \strokec4 , \cf6 \strokec6 'Virgin Islands'\cf4 \strokec4 , \cf6 \strokec6 'Puerto Rico'\cf4 \strokec4 , \cf6 \strokec6 'Dominican Republic'\cf4 \strokec4 , \cf6 \strokec6 'Turks and Caicos Islands'\cf4 \strokec4 ], [\cf6 \strokec6 'Central America'\cf4 \strokec4 , \cf6 \strokec6 'United States Gulf Coast (especially Florida Panhandle)'\cf4 \strokec4 ]]\cb1 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # damages (USD($)) of hurricanes\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 damages\cf4 \strokec4  = [\cf6 \strokec6 'Damages not recorded'\cf4 \strokec4 , \cf6 \strokec6 '100M'\cf4 \strokec4 , \cf6 \strokec6 'Damages not recorded'\cf4 \strokec4 , \cf6 \strokec6 '40M'\cf4 \strokec4 , \cf6 \strokec6 '27.9M'\cf4 \strokec4 , \cf6 \strokec6 '5M'\cf4 \strokec4 , \cf6 \strokec6 'Damages not recorded'\cf4 \strokec4 , \cf6 \strokec6 '306M'\cf4 \strokec4 , \cf6 \strokec6 '2M'\cf4 \strokec4 , \cf6 \strokec6 '65.8M'\cf4 \strokec4 , \cf6 \strokec6 '326M'\cf4 \strokec4 , \cf6 \strokec6 '60.3M'\cf4 \strokec4 , \cf6 \strokec6 '208M'\cf4 \strokec4 , \cf6 \strokec6 '1.42B'\cf4 \strokec4 , \cf6 \strokec6 '25.4M'\cf4 \strokec4 , \cf6 \strokec6 'Damages not recorded'\cf4 \strokec4 , \cf6 \strokec6 '1.54B'\cf4 \strokec4 , \cf6 \strokec6 '1.24B'\cf4 \strokec4 , \cf6 \strokec6 '7.1B'\cf4 \strokec4 , \cf6 \strokec6 '10B'\cf4 \strokec4 , \cf6 \strokec6 '26.5B'\cf4 \strokec4 , \cf6 \strokec6 '6.2B'\cf4 \strokec4 , \cf6 \strokec6 '5.37B'\cf4 \strokec4 , \cf6 \strokec6 '23.3B'\cf4 \strokec4 , \cf6 \strokec6 '1.01B'\cf4 \strokec4 , \cf6 \strokec6 '125B'\cf4 \strokec4 , \cf6 \strokec6 '12B'\cf4 \strokec4 , \cf6 \strokec6 '29.4B'\cf4 \strokec4 , \cf6 \strokec6 '1.76B'\cf4 \strokec4 , \cf6 \strokec6 '720M'\cf4 \strokec4 , \cf6 \strokec6 '15.1B'\cf4 \strokec4 , \cf6 \strokec6 '64.8B'\cf4 \strokec4 , \cf6 \strokec6 '91.6B'\cf4 \strokec4 , \cf6 \strokec6 '25.1B'\cf4 \strokec4 ]\cb1 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # deaths for each hurricane\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 deaths\cf4 \strokec4  = [\cf5 \strokec5 90\cf4 \strokec4 ,\cf5 \strokec5 4000\cf4 \strokec4 ,\cf5 \strokec5 16\cf4 \strokec4 ,\cf5 \strokec5 3103\cf4 \strokec4 ,\cf5 \strokec5 179\cf4 \strokec4 ,\cf5 \strokec5 184\cf4 \strokec4 ,\cf5 \strokec5 408\cf4 \strokec4 ,\cf5 \strokec5 682\cf4 \strokec4 ,\cf5 \strokec5 5\cf4 \strokec4 ,\cf5 \strokec5 1023\cf4 \strokec4 ,\cf5 \strokec5 43\cf4 \strokec4 ,\cf5 \strokec5 319\cf4 \strokec4 ,\cf5 \strokec5 688\cf4 \strokec4 ,\cf5 \strokec5 259\cf4 \strokec4 ,\cf5 \strokec5 37\cf4 \strokec4 ,\cf5 \strokec5 11\cf4 \strokec4 ,\cf5 \strokec5 2068\cf4 \strokec4 ,\cf5 \strokec5 269\cf4 \strokec4 ,\cf5 \strokec5 318\cf4 \strokec4 ,\cf5 \strokec5 107\cf4 \strokec4 ,\cf5 \strokec5 65\cf4 \strokec4 ,\cf5 \strokec5 19325\cf4 \strokec4 ,\cf5 \strokec5 51\cf4 \strokec4 ,\cf5 \strokec5 124\cf4 \strokec4 ,\cf5 \strokec5 17\cf4 \strokec4 ,\cf5 \strokec5 1836\cf4 \strokec4 ,\cf5 \strokec5 125\cf4 \strokec4 ,\cf5 \strokec5 87\cf4 \strokec4 ,\cf5 \strokec5 45\cf4 \strokec4 ,\cf5 \strokec5 133\cf4 \strokec4 ,\cf5 \strokec5 603\cf4 \strokec4 ,\cf5 \strokec5 138\cf4 \strokec4 ,\cf5 \strokec5 3057\cf4 \strokec4 ,\cf5 \strokec5 74\cf4 \strokec4 ]\cb1 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # 1\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # Update Recorded Damages\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 conversion\cf4 \strokec4  = \{\cf6 \strokec6 "M"\cf4 \strokec4 : \cf5 \strokec5 1000000\cf4 \strokec4 ,\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3               \cf6 \strokec6 "B"\cf4 \strokec4 : \cf5 \strokec5 1000000000\cf4 \strokec4 \}\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf7 \cb3 \strokec7 def updated_damages\cf4 \strokec4 (\cf5 \strokec5 damages\cf4 \strokec4 ):\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3   \cf5 \strokec5 updated_list\cf4 \strokec4  = []\cb1 \
-\cb3   \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 damages\cf4 \strokec4 :\cb1 \
-\cb3     \cf7 \strokec7 if\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  == \cf6 \strokec6 'Damages not recorded'\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 updated_list\cf4 \strokec4 .\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 damage\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  \cf6 \strokec6 "M"\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 clean_num\cf4 \strokec4  = float(\cf5 \strokec5 damage\cf4 \strokec4 .\cf8 \strokec8 strip\cf4 \strokec4 (\cf6 \strokec6 "M"\cf4 \strokec4 ))\cb1 \
-\cb3       \cf5 \strokec5 updated_list\cf4 \strokec4 .\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 clean_num\cf4 \strokec4  * \cf5 \strokec5 conversion\cf4 \strokec4 [\cf6 \strokec6 "M"\cf4 \strokec4 ])\cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  \cf6 \strokec6 "B"\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 clean_num\cf4 \strokec4  = float(\cf5 \strokec5 damage\cf4 \strokec4 .\cf8 \strokec8 strip\cf4 \strokec4 (\cf6 \strokec6 "B"\cf4 \strokec4 ))\cb1 \
-\cb3       \cf5 \strokec5 updated_list\cf4 \strokec4 .\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 clean_num\cf4 \strokec4  * \cf5 \strokec5 conversion\cf4 \strokec4 [\cf6 \strokec6 "B"\cf4 \strokec4 ])\cb1 \
-\cb3   \cf7 \strokec7 return\cf4 \strokec4  \cf5 \strokec5 updated_list\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # test function by updating damages\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 damages_float\cf4 \strokec4  = \cf5 \strokec5 updated_damages\cf4 \strokec4 (\cf5 \strokec5 damages\cf4 \strokec4 )\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 #print(damages_float)\cf4 \cb1 \strokec4 \
-\
-\
-\cf2 \cb3 \strokec2 # 2 \cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # Create a Table\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf7 \cb3 \strokec7 def hurricane_data\cf4 \strokec4 (\cf5 \strokec5 names\cf4 \strokec4 , \cf5 \strokec5 months\cf4 \strokec4 , \cf5 \strokec5 years\cf4 \strokec4 , \cf5 \strokec5 max_sustained_winds\cf4 \strokec4 , \cf5 \strokec5 areas_affected\cf4 \strokec4 , \cf5 \strokec5 damages_float\cf4 \strokec4 , \cf5 \strokec5 deaths\cf4 \strokec4 ):\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3   \cf5 \strokec5 hurricanes\cf4 \strokec4  = \{\}\cb1 \
-\cb3   \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 i\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  range(\cf5 \strokec5 0\cf4 \strokec4 , len(\cf5 \strokec5 names\cf4 \strokec4 )):\cb1 \
-\cb3     \cf5 \strokec5 hurricanes\cf4 \strokec4 [\cf5 \strokec5 names\cf4 \strokec4 [\cf5 \strokec5 i\cf4 \strokec4 ]] = \{\cb1 \
-\cb3       \cf6 \strokec6 "Name"\cf4 \strokec4 : \cf5 \strokec5 names\cf4 \strokec4 [\cf5 \strokec5 i\cf4 \strokec4 ],\cb1 \
-\cb3       \cf6 \strokec6 "Month"\cf4 \strokec4 : \cf5 \strokec5 months\cf4 \strokec4 [\cf5 \strokec5 i\cf4 \strokec4 ],\cb1 \
-\cb3       \cf6 \strokec6 "Year"\cf4 \strokec4 : \cf5 \strokec5 years\cf4 \strokec4 [\cf5 \strokec5 i\cf4 \strokec4 ],\cb1 \
-\cb3       \cf6 \strokec6 "Max Sustained Wind"\cf4 \strokec4 : \cf5 \strokec5 max_sustained_winds\cf4 \strokec4 [\cf5 \strokec5 i\cf4 \strokec4 ],\cb1 \
-\cb3       \cf6 \strokec6 "Areas Affected"\cf4 \strokec4 : \cf5 \strokec5 areas_affected\cf4 \strokec4 [\cf5 \strokec5 i\cf4 \strokec4 ],\cb1 \
-\cb3       \cf6 \strokec6 "Damage"\cf4 \strokec4 : \cf5 \strokec5 damages_float\cf4 \strokec4 [\cf5 \strokec5 i\cf4 \strokec4 ],\cb1 \
-\cb3       \cf6 \strokec6 "Deaths"\cf4 \strokec4 : \cf5 \strokec5 deaths\cf4 \strokec4 [\cf5 \strokec5 i\cf4 \strokec4 ]\cb1 \
-\cb3     \}\cb1 \
-\cb3   \cf7 \strokec7 return\cf4 \strokec4  \cf5 \strokec5 hurricanes\cf4 \cb1 \strokec4 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 #testing function on the lists of data provided:\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 #print(hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths))\cf4 \cb1 \strokec4 \
-\
-\cf2 \cb3 \strokec2 # Create and view the hurricanes dictionary\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # 3\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # Organizing by Year\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf7 \cb3 \strokec7 def hurricanes_year\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 ):\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3   \cf5 \strokec5 by_year_dict\cf4 \strokec4  = \{\}\cb1 \
-\cb3   \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 name\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 :\cb1 \
-\cb3     \cf5 \strokec5 current_cane\cf4 \strokec4  = \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 [\cf5 \strokec5 name\cf4 \strokec4 ]\cb1 \
-\cb3     \cf5 \strokec5 current_year\cf4 \strokec4  = \cf5 \strokec5 current_cane\cf4 \strokec4 [\cf6 \strokec6 "Year"\cf4 \strokec4 ]\cb1 \
-\cb3     \cf7 \strokec7 if\cf4 \strokec4  \cf5 \strokec5 current_year\cf4 \strokec4  \cf7 \strokec7 not\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 by_year_dict\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 by_year_dict\cf4 \strokec4 [\cf5 \strokec5 current_year\cf4 \strokec4 ] = [\cf5 \strokec5 current_cane\cf4 \strokec4 ]\cb1 \
-\cb3     \cf7 \strokec7 else\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 by_year_dict\cf4 \strokec4 [\cf5 \strokec5 current_year\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 current_cane\cf4 \strokec4 )\cb1 \
-\cb3   \cf7 \strokec7 return\cf4 \strokec4  \cf5 \strokec5 by_year_dict\cf4 \cb1 \strokec4 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # create a new dictionary of hurricanes with year and key\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 hurricanes_dict\cf4 \strokec4  = \cf5 \strokec5 hurricane_data\cf4 \strokec4 (\cf5 \strokec5 names\cf4 \strokec4 , \cf5 \strokec5 months\cf4 \strokec4 , \cf5 \strokec5 years\cf4 \strokec4 , \cf5 \strokec5 max_sustained_winds\cf4 \strokec4 , \cf5 \strokec5 areas_affected\cf4 \strokec4 , \cf5 \strokec5 damages_float\cf4 \strokec4 , \cf5 \strokec5 deaths\cf4 \strokec4 )\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 #print(f"The hurricanes year is ,\{hurricanes_year(hurricanes_dict)\}")\cf4 \cb1 \strokec4 \
-\
-\cf2 \cb3 \strokec2 # 4\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # Counting Damaged Areas\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # create dictionary of areas to store the number of hurricanes involved in\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf7 \cb3 \strokec7 def affected_area\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 ):\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3   \cf5 \strokec5 area_dict\cf4 \strokec4  = \{\}\cb1 \
-\cb3   \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 name\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 :\cb1 \
-\cb3     \cf5 \strokec5 areas_list\cf4 \strokec4  = \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 [\cf5 \strokec5 name\cf4 \strokec4 ][\cf6 \strokec6 "Areas Affected"\cf4 \strokec4 ]\cb1 \
-\cb3     \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 area\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 areas_list\cf4 \strokec4 :\cb1 \
-\cb3       \cf7 \strokec7 if\cf4 \strokec4  \cf5 \strokec5 area\cf4 \strokec4  \cf7 \strokec7 not\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 area_dict\cf4 \strokec4 :\cb1 \
-\cb3         \cf5 \strokec5 area_dict\cf4 \strokec4 [\cf5 \strokec5 area\cf4 \strokec4 ] = \cf5 \strokec5 1\cf4 \strokec4    \cb1 \
-\cb3       \cf7 \strokec7 else\cf4 \strokec4 :\cb1 \
-\cb3         \cf5 \strokec5 area_dict\cf4 \strokec4 [\cf5 \strokec5 area\cf4 \strokec4 ] += \cf5 \strokec5 1\cf4 \strokec4    \cb1 \
-\cb3   \cf7 \strokec7 return\cf4 \strokec4  \cf5 \strokec5 area_dict\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 hurricanes_dict\cf4 \strokec4  = \cf5 \strokec5 hurricane_data\cf4 \strokec4 (\cf5 \strokec5 names\cf4 \strokec4 , \cf5 \strokec5 months\cf4 \strokec4 , \cf5 \strokec5 years\cf4 \strokec4 , \cf5 \strokec5 max_sustained_winds\cf4 \strokec4 , \cf5 \strokec5 areas_affected\cf4 \strokec4 , \cf5 \strokec5 damages_float\cf4 \strokec4 , \cf5 \strokec5 deaths\cf4 \strokec4 )\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 #print(f"The number of affected area is,\{affected_area(hurricanes_dict)\}")\cf4 \cb1 \strokec4 \
-\
-\cf2 \cb3 \strokec2 # 5 \cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # Calculating Maximum Hurricane Count\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # find most frequently affected area and the number of hurricanes involved in\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf7 \cb3 \strokec7 def area_affected_most\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 ): \cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3   \cf5 \strokec5 max_area\cf4 \strokec4  = \cf6 \strokec6 ""\cf4 \cb1 \strokec4 \
-\cb3   \cf5 \strokec5 max_area_count\cf4 \strokec4  = \cf5 \strokec5 0\cf4 \cb1 \strokec4 \
-\cb3   \cf5 \strokec5 affected_areas_count\cf4 \strokec4  = \cf5 \strokec5 affected_area\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 )\cb1 \
-\cb3   \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 area\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 affected_areas_count\cf4 \strokec4 :\cb1 \
-\cb3     \cf5 \strokec5 current_area_count\cf4 \strokec4  = \cf5 \strokec5 affected_areas_count\cf4 \strokec4 [\cf5 \strokec5 area\cf4 \strokec4 ]\cb1 \
-\cb3     \cf7 \strokec7 if\cf4 \strokec4  \cf5 \strokec5 current_area_count\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 max_area_count\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 max_area\cf4 \strokec4  = \cf5 \strokec5 area\cf4 \cb1 \strokec4 \
-\cb3       \cf5 \strokec5 max_area_count\cf4 \strokec4  = \cf5 \strokec5 current_area_count\cf4 \strokec4  \cb1 \
-\cb3   \cf7 \strokec7 return\cf4 \strokec4  \cf5 \strokec5 max_area\cf4 \strokec4  , \cf5 \strokec5 max_area_count\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 hurricanes_dict\cf4 \strokec4  = \cf5 \strokec5 hurricane_data\cf4 \strokec4 (\cf5 \strokec5 names\cf4 \strokec4 , \cf5 \strokec5 months\cf4 \strokec4 , \cf5 \strokec5 years\cf4 \strokec4 , \cf5 \strokec5 max_sustained_winds\cf4 \strokec4 , \cf5 \strokec5 areas_affected\cf4 \strokec4 , \cf5 \strokec5 damages_float\cf4 \strokec4 , \cf5 \strokec5 deaths\cf4 \strokec4 )\cb1 \
-\cf5 \cb3 \strokec5 most_hit_area\cf4 \strokec4 , \cf5 \strokec5 hit_count\cf4 \strokec4  = \cf5 \strokec5 area_affected_most\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 )\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3 print(\cf5 \strokec5 f\cf6 \strokec6 "The area affected by the most hurricanes is \{most_hit_area\} with \{hit_count\} hits."\cf4 \strokec4 )\cb1 \
-\cb3   \cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # 6\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # Calculating the Deadliest Hurricane\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # find highest mortality hurricane and the number of deaths\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf7 \cb3 \strokec7 def greatest_number_deaths\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 ):\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3   \cf5 \strokec5 max_mortality_hurricane\cf4 \strokec4  = \cf6 \strokec6 ""\cf4 \cb1 \strokec4 \
-\cb3   \cf5 \strokec5 max_mortality_count\cf4 \strokec4  = \cf5 \strokec5 0\cf4 \cb1 \strokec4 \
-\cb3   \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 hurricane\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 :\cb1 \
-\cb3     \cf5 \strokec5 number_of_deaths\cf4 \strokec4  = \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 [\cf5 \strokec5 hurricane\cf4 \strokec4 ][\cf6 \strokec6 "Deaths"\cf4 \strokec4 ]\cb1 \
-\cb3     \cf7 \strokec7 if\cf4 \strokec4  \cf5 \strokec5 max_mortality_count\cf4 \strokec4  \cf5 \strokec5 <\cf4 \strokec4  \cf5 \strokec5 number_of_deaths\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 max_mortality_count\cf4 \strokec4  = \cf5 \strokec5 number_of_deaths\cf4 \cb1 \strokec4 \
-\cb3       \cf5 \strokec5 max_mortality_hurricane\cf4 \strokec4  = \cf5 \strokec5 hurricane\cf4 \cb1 \strokec4 \
-\cb3   \cf7 \strokec7 return\cf4 \strokec4  \cf5 \strokec5 max_mortality_hurricane\cf4 \strokec4  , \cf5 \strokec5 max_mortality_count\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 hurricanes_dict\cf4 \strokec4  = \cf5 \strokec5 hurricane_data\cf4 \strokec4 (\cf5 \strokec5 names\cf4 \strokec4 , \cf5 \strokec5 months\cf4 \strokec4 , \cf5 \strokec5 years\cf4 \strokec4 , \cf5 \strokec5 max_sustained_winds\cf4 \strokec4 , \cf5 \strokec5 areas_affected\cf4 \strokec4 , \cf5 \strokec5 damages_float\cf4 \strokec4 , \cf5 \strokec5 deaths\cf4 \strokec4 )\cb1 \
-\cf5 \cb3 \strokec5 most_hit_area\cf4 \strokec4 , \cf5 \strokec5 hit_count\cf4 \strokec4  = \cf5 \strokec5 greatest_number_deaths\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 )\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3 print(\cf5 \strokec5 f\cf6 \strokec6 "The deadliest hurricanes is \{most_hit_area\} with \{hit_count\} hits."\cf4 \strokec4 )\cb1 \
-\
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # 7\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # Rating Hurricanes by Mortality\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # categorize hurricanes in new dictionary with mortality severity as key\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf7 \cb3 \strokec7 def group_by_mortality\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 ):\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3   \cf5 \strokec5 hurricanes_by_mortality\cf4 \strokec4  = \{\cf5 \strokec5 0\cf4 \strokec4 : [], \cf5 \strokec5 1\cf4 \strokec4 : [], \cf5 \strokec5 2\cf4 \strokec4 : [], \cf5 \strokec5 3\cf4 \strokec4 : [], \cf5 \strokec5 4\cf4 \strokec4 : [], \cf5 \strokec5 5\cf4 \strokec4 : []\}\cb1 \
-\cb3   \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 hurricane\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 :\cb1 \
-\cb3     \cf5 \strokec5 hurricane_data\cf4 \strokec4  = \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 [\cf5 \strokec5 hurricane\cf4 \strokec4 ]\cb1 \
-\cb3     \cf5 \strokec5 deaths\cf4 \strokec4  = \cf5 \strokec5 hurricane_data\cf4 \strokec4 [\cf6 \strokec6 "Deaths"\cf4 \strokec4 ]\cb1 \
-\cb3     \cf7 \strokec7 if\cf4 \strokec4  \cf5 \strokec5 deaths\cf4 \strokec4  == \cf5 \strokec5 0\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_mortality\cf4 \strokec4 [\cf5 \strokec5 0\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 hurricane_data\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  \cf5 \strokec5 deaths\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 0\cf4 \strokec4  \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 deaths\cf4 \strokec4  \cf5 \strokec5 <\cf4 \strokec4 = \cf5 \strokec5 100\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_mortality\cf4 \strokec4 [\cf5 \strokec5 1\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 hurricane_data\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  \cf5 \strokec5 deaths\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 100\cf4 \strokec4  \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 deaths\cf4 \strokec4  \cf5 \strokec5 <\cf4 \strokec4 = \cf5 \strokec5 500\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_mortality\cf4 \strokec4 [\cf5 \strokec5 2\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 hurricane_data\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  \cf5 \strokec5 deaths\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 500\cf4 \strokec4  \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 deaths\cf4 \strokec4  \cf5 \strokec5 <\cf4 \strokec4 = \cf5 \strokec5 1000\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_mortality\cf4 \strokec4 [\cf5 \strokec5 3\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 hurricane_data\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  \cf5 \strokec5 deaths\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 1000\cf4 \strokec4  \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 deaths\cf4 \strokec4  \cf5 \strokec5 <\cf4 \strokec4 = \cf5 \strokec5 10000\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_mortality\cf4 \strokec4 [\cf5 \strokec5 4\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 hurricane_data\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 else\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_mortality\cf4 \strokec4 [\cf5 \strokec5 5\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 hurricane_data\cf4 \strokec4 )\cb1 \
-\cb3   \cf7 \strokec7 return\cf4 \strokec4  \cf5 \strokec5 hurricanes_by_mortality\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 hurricanes_dict\cf4 \strokec4  = \cf5 \strokec5 hurricane_data\cf4 \strokec4 (\cf5 \strokec5 names\cf4 \strokec4 , \cf5 \strokec5 months\cf4 \strokec4 , \cf5 \strokec5 years\cf4 \strokec4 , \cf5 \strokec5 max_sustained_winds\cf4 \strokec4 , \cf5 \strokec5 areas_affected\cf4 \strokec4 , \cf5 \strokec5 damages_float\cf4 \strokec4 , \cf5 \strokec5 deaths\cf4 \strokec4 )\cb1 \
-\cf5 \cb3 \strokec5 group_by_mortality\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 )\cb1 \
-\cf5 \cb3 \strokec5 rated_hurricanes\cf4 \strokec4  = \cf5 \strokec5 group_by_mortality\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 )\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3 print(\cf5 \strokec5 f\cf6 \strokec6 "The ratings of hurricanes are \{rated_hurricanes\}"\cf4 \strokec4 )\cb1 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # 8 Calculating Hurricane Maximum Damage\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # find highest damage inducing hurricane and its total cost\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf7 \cb3 \strokec7 def highest_damage_hurricane\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 ):\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3   \cf5 \strokec5 max_damage_hurricane\cf4 \strokec4  = \cf6 \strokec6 ""\cf4 \cb1 \strokec4 \
-\cb3   \cf5 \strokec5 max_damage_cost\cf4 \strokec4  = \cf5 \strokec5 0\cf4 \cb1 \strokec4 \
-\cb3   \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 hurricane\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 :\cb1 \
-\cb3     \cf5 \strokec5 hurricane_data\cf4 \strokec4  = \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 [\cf5 \strokec5 hurricane\cf4 \strokec4 ]\cb1 \
-\cb3     \cf5 \strokec5 damage\cf4 \strokec4  = \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 [\cf5 \strokec5 hurricane\cf4 \strokec4 ][\cf6 \strokec6 "Damage"\cf4 \strokec4 ]\cb1 \
-\cb3     \cf7 \strokec7 if\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf5 \strokec5 !\cf4 \strokec4 = \cf6 \strokec6 "Damages not recorded"\cf4 \strokec4  \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4   \cf5 \strokec5 max_damage_cost\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 max_damage_cost\cf4 \strokec4  = \cf5 \strokec5 damage\cf4 \cb1 \strokec4 \
-\cb3       \cf5 \strokec5 max_damage_hurricane\cf4 \strokec4  = \cf5 \strokec5 hurricane\cf4 \cb1 \strokec4 \
-\cb3   \cf7 \strokec7 return\cf4 \strokec4  \cf5 \strokec5 max_damage_hurricane\cf4 \strokec4 , \cf5 \strokec5 max_damage_cost\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 max_damage_hurricane\cf4 \strokec4 ,\cf5 \strokec5 max_damage_cost\cf4 \strokec4  = \cf5 \strokec5 highest_damage_hurricane\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 )\cb1 \
-\cf5 \cb3 \strokec5 hurricanes_dict\cf4 \strokec4  = \cf5 \strokec5 hurricane_data\cf4 \strokec4 (\cf5 \strokec5 names\cf4 \strokec4 , \cf5 \strokec5 months\cf4 \strokec4 , \cf5 \strokec5 years\cf4 \strokec4 , \cf5 \strokec5 max_sustained_winds\cf4 \strokec4 , \cf5 \strokec5 areas_affected\cf4 \strokec4 , \cf5 \strokec5 damages_float\cf4 \strokec4 , \cf5 \strokec5 deaths\cf4 \strokec4 )\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3 print(\cf5 \strokec5 f\cf6 \strokec6 "The highest damage inducing hurricane is \{max_damage_hurricane\} and the cost is \{max_damage_cost\}"\cf4 \strokec4 )\cb1 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # 9\cf4 \cb1 \strokec4 \
-\cf2 \cb3 \strokec2 # Rating Hurricanes by Damage\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 damage_scale\cf4 \strokec4  = \{\cf5 \strokec5 0\cf4 \strokec4 : \cf5 \strokec5 0\cf4 \strokec4 ,\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3                 \cf5 \strokec5 1\cf4 \strokec4 : \cf5 \strokec5 100000000\cf4 \strokec4 ,\cb1 \
-\cb3                 \cf5 \strokec5 2\cf4 \strokec4 : \cf5 \strokec5 1000000000\cf4 \strokec4 ,\cb1 \
-\cb3                 \cf5 \strokec5 3\cf4 \strokec4 : \cf5 \strokec5 10000000000\cf4 \strokec4 ,\cb1 \
-\cb3                 \cf5 \strokec5 4\cf4 \strokec4 : \cf5 \strokec5 50000000000\cf4 \strokec4 \}\cb1 \
-\cb3   \cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf2 \cb3 \strokec2 # categorize hurricanes in new dictionary with damage severity as key\cf4 \cb1 \strokec4 \
-\pard\pardeftab720\partightenfactor0
-\cf7 \cb3 \strokec7 def rating_hurricanes_by_damage\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 ):\cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3   \cf5 \strokec5 hurricanes_by_damage\cf4 \strokec4  = \{\cf5 \strokec5 0\cf4 \strokec4 :[],\cf5 \strokec5 1\cf4 \strokec4 :[],\cf5 \strokec5 2\cf4 \strokec4 :[],\cf5 \strokec5 3\cf4 \strokec4 :[],\cf5 \strokec5 4\cf4 \strokec4 :[],\cf5 \strokec5 5\cf4 \strokec4 :[]\}\cb1 \
-\cb3   \cf7 \strokec7 for\cf4 \strokec4  \cf5 \strokec5 hurricane\cf4 \strokec4  \cf7 \strokec7 in\cf4 \strokec4  \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 :\cb1 \
-\cb3     \cf5 \strokec5 current_hurricane\cf4 \strokec4  = \cf5 \strokec5 hurricanes_dict\cf4 \strokec4 [\cf5 \strokec5 hurricane\cf4 \strokec4 ]\cb1 \
-\cb3     \cf5 \strokec5 damage\cf4 \strokec4  = \cf5 \strokec5 current_hurricane\cf4 \strokec4 [\cf6 \strokec6 "Damage"\cf4 \strokec4 ]\cb1 \
-\cb3     \cf7 \strokec7 if\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  == \cf6 \strokec6 "Damages not recorded"\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_damage\cf4 \strokec4 [\cf5 \strokec5 0\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 current_hurricane\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  isinstance(\cf5 \strokec5 damage\cf4 \strokec4 , (int, float)) \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 0\cf4 \strokec4  \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf5 \strokec5 <\cf4 \strokec4 = \cf5 \strokec5 100000000\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_damage\cf4 \strokec4 [\cf5 \strokec5 1\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 current_hurricane\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  isinstance(\cf5 \strokec5 damage\cf4 \strokec4 , (int, float)) \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 100000000\cf4 \strokec4  \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf5 \strokec5 <\cf4 \strokec4 = \cf5 \strokec5 1000000000\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_damage\cf4 \strokec4 [\cf5 \strokec5 2\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 current_hurricane\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  isinstance(\cf5 \strokec5 damage\cf4 \strokec4 , (int, float)) \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 1000000000\cf4 \strokec4  \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf5 \strokec5 <\cf4 \strokec4 = \cf5 \strokec5 10000000000\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_damage\cf4 \strokec4 [\cf5 \strokec5 3\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 current_hurricane\cf4 \strokec4 ) \cb1 \
-\cb3     \cf7 \strokec7 elif\cf4 \strokec4  isinstance(\cf5 \strokec5 damage\cf4 \strokec4 , (int, float)) \cf7 \strokec7 and\cf4 \strokec4  \cf5 \strokec5 damage\cf4 \strokec4  \cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 50000000000\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_damage\cf4 \strokec4 [\cf5 \strokec5 5\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 current_hurricane\cf4 \strokec4 )\cb1 \
-\cb3     \cf7 \strokec7 else\cf4 \strokec4 :\cb1 \
-\cb3       \cf5 \strokec5 hurricanes_by_damage\cf4 \strokec4 [\cf5 \strokec5 4\cf4 \strokec4 ].\cf8 \strokec8 append\cf4 \strokec4 (\cf5 \strokec5 current_hurricane\cf4 \strokec4 )\cb1 \
-\cb3   \cf7 \strokec7 return\cf4 \strokec4  \cf5 \strokec5 hurricanes_by_damage\cf4 \cb1 \strokec4 \
-\
-\pard\pardeftab720\partightenfactor0
-\cf5 \cb3 \strokec5 rating_hurricanes_by_damage\cf4 \strokec4  = \cf5 \strokec5 rating_hurricanes_by_damage\cf4 \strokec4 (\cf5 \strokec5 hurricanes_dict\cf4 \strokec4 )\cb1 \
-\cf5 \cb3 \strokec5 hurricanes_dict\cf4 \strokec4  = \cf5 \strokec5 hurricane_data\cf4 \strokec4 (\cf5 \strokec5 names\cf4 \strokec4 , \cf5 \strokec5 months\cf4 \strokec4 , \cf5 \strokec5 years\cf4 \strokec4 , \cf5 \strokec5 max_sustained_winds\cf4 \strokec4 , \cf5 \strokec5 areas_affected\cf4 \strokec4 , \cf5 \strokec5 damages_float\cf4 \strokec4 , \cf5 \strokec5 deaths\cf4 \strokec4 ) \cb1 \
-\pard\pardeftab720\partightenfactor0
-\cf4 \cb3 print(\cf5 \strokec5 f\cf6 \strokec6 "Rating of hurricanes by the cost of damage is \{rating_hurricanes_by_damage\}"\cf4 \strokec4 )   \cb1 \
-\
-\
-\cb3     \cb1 \
-\cb3     \cb1 \
-\
-\cb3     \cb1 \
-\
-}
+# months of hurricanes
+months = ['October', 'September', 'September', 'November', 'August', 'September', 'September', 'September', 'September', 'September', 'September', 'October', 'September', 'August', 'September', 'September', 'August', 'August', 'September', 'September', 'August', 'October', 'September', 'September', 'July', 'August', 'September', 'October', 'August', 'September', 'October', 'September', 'September', 'October']
+
+# years of hurricanes
+years = [1924, 1928, 1932, 1932, 1933, 1933, 1935, 1938, 1953, 1955, 1961, 1961, 1967, 1969, 1971, 1977, 1979, 1980, 1988, 1989, 1992, 1998, 2003, 2004, 2005, 2005, 2005, 2005, 2007, 2007, 2016, 2017, 2017, 2018]
+
+# maximum sustained winds (mph) of hurricanes
+max_sustained_winds = [165, 160, 160, 175, 160, 160, 185, 160, 160, 175, 175, 160, 160, 175, 160, 175, 175, 190, 185, 160, 175, 180, 165, 165, 160, 175, 180, 185, 175, 175, 165, 180, 175, 160]
+
+# areas affected by each hurricane
+areas_affected = [['Central America', 'Mexico', 'Cuba', 'Florida', 'The Bahamas'], ['Lesser Antilles', 'The Bahamas', 'United States East Coast', 'Atlantic Canada'], ['The Bahamas', 'Northeastern United States'], ['Lesser Antilles', 'Jamaica', 'Cayman Islands', 'Cuba', 'The Bahamas', 'Bermuda'], ['The Bahamas', 'Cuba', 'Florida', 'Texas', 'Tamaulipas'], ['Jamaica', 'Yucatn Peninsula'], ['The Bahamas', 'Florida', 'Georgia', 'The Carolinas', 'Virginia'], ['Southeastern United States', 'Northeastern United States', 'Southwestern Quebec'], ['Bermuda', 'New England', 'Atlantic Canada'], ['Lesser Antilles', 'Central America'], ['Texas', 'Louisiana', 'Midwestern United States'], ['Central America'], ['The Caribbean', 'Mexico', 'Texas'], ['Cuba', 'United States Gulf Coast'], ['The Caribbean', 'Central America', 'Mexico', 'United States Gulf Coast'], ['Mexico'], ['The Caribbean', 'United States East coast'], ['The Caribbean', 'Yucatn Peninsula', 'Mexico', 'South Texas'], ['Jamaica', 'Venezuela', 'Central America', 'Hispaniola', 'Mexico'], ['The Caribbean', 'United States East Coast'], ['The Bahamas', 'Florida', 'United States Gulf Coast'], ['Central America', 'Yucatn Peninsula', 'South Florida'], ['Greater Antilles', 'Bahamas', 'Eastern United States', 'Ontario'], ['The Caribbean', 'Venezuela', 'United States Gulf Coast'], ['Windward Islands', 'Jamaica', 'Mexico', 'Texas'], ['Bahamas', 'United States Gulf Coast'], ['Cuba', 'United States Gulf Coast'], ['Greater Antilles', 'Central America', 'Florida'], ['The Caribbean', 'Central America'], ['Nicaragua', 'Honduras'], ['Antilles', 'Venezuela', 'Colombia', 'United States East Coast', 'Atlantic Canada'], ['Cape Verde', 'The Caribbean', 'British Virgin Islands', 'U.S. Virgin Islands', 'Cuba', 'Florida'], ['Lesser Antilles', 'Virgin Islands', 'Puerto Rico', 'Dominican Republic', 'Turks and Caicos Islands'], ['Central America', 'United States Gulf Coast (especially Florida Panhandle)']]
+
+# damages (USD($)) of hurricanes
+damages = ['Damages not recorded', '100M', 'Damages not recorded', '40M', '27.9M', '5M', 'Damages not recorded', '306M', '2M', '65.8M', '326M', '60.3M', '208M', '1.42B', '25.4M', 'Damages not recorded', '1.54B', '1.24B', '7.1B', '10B', '26.5B', '6.2B', '5.37B', '23.3B', '1.01B', '125B', '12B', '29.4B', '1.76B', '720M', '15.1B', '64.8B', '91.6B', '25.1B']
+
+# deaths for each hurricane
+deaths = [90,4000,16,3103,179,184,408,682,5,1023,43,319,688,259,37,11,2068,269,318,107,65,19325,51,124,17,1836,125,87,45,133,603,138,3057,74]
+
+# 1
+# Update Recorded Damages
+conversion = {"M": 1000000,
+              "B": 1000000000}
+def updated_damages(damages):
+  updated_list = []
+  for damage in damages:
+    if damage == 'Damages not recorded':
+      updated_list.append(damage)
+    elif "M" in damage:
+      clean_num = float(damage.strip("M"))
+      updated_list.append(clean_num * conversion["M"])
+    elif "B" in damage:
+      clean_num = float(damage.strip("B"))
+      updated_list.append(clean_num * conversion["B"])
+  return updated_list
+# test function by updating damages
+damages_float = updated_damages(damages)
+#print(damages_float)
+
+
+# 2 
+# Create a Table
+def hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths):
+  hurricanes = {}
+  for i in range(0, len(names)):
+    hurricanes[names[i]] = {
+      "Name": names[i],
+      "Month": months[i],
+      "Year": years[i],
+      "Max Sustained Wind": max_sustained_winds[i],
+      "Areas Affected": areas_affected[i],
+      "Damage": damages_float[i],
+      "Deaths": deaths[i]
+    }
+  return hurricanes
+
+#testing function on the lists of data provided:
+#print(hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths))
+
+# Create and view the hurricanes dictionary
+# 3
+# Organizing by Year
+def hurricanes_year(hurricanes_dict):
+  by_year_dict = {}
+  for name in hurricanes_dict:
+    current_cane = hurricanes_dict[name]
+    current_year = current_cane["Year"]
+    if current_year not in by_year_dict:
+      by_year_dict[current_year] = [current_cane]
+    else:
+      by_year_dict[current_year].append(current_cane)
+  return by_year_dict
+
+# create a new dictionary of hurricanes with year and key
+hurricanes_dict = hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths)
+#print(f"The hurricanes year is ,{hurricanes_year(hurricanes_dict)}")
+
+# 4
+# Counting Damaged Areas
+# create dictionary of areas to store the number of hurricanes involved in
+def affected_area(hurricanes_dict):
+  area_dict = {}
+  for name in hurricanes_dict:
+    areas_list = hurricanes_dict[name]["Areas Affected"]
+    for area in areas_list:
+      if area not in area_dict:
+        area_dict[area] = 1   
+      else:
+        area_dict[area] += 1   
+  return area_dict
+hurricanes_dict = hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths)
+#print(f"The number of affected area is,{affected_area(hurricanes_dict)}")
+
+# 5 
+# Calculating Maximum Hurricane Count
+# find most frequently affected area and the number of hurricanes involved in
+def area_affected_most(hurricanes_dict): 
+  max_area = ""
+  max_area_count = 0
+  affected_areas_count = affected_area(hurricanes_dict)
+  for area in affected_areas_count:
+    current_area_count = affected_areas_count[area]
+    if current_area_count > max_area_count:
+      max_area = area
+      max_area_count = current_area_count 
+  return max_area , max_area_count
+hurricanes_dict = hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths)
+most_hit_area, hit_count = area_affected_most(hurricanes_dict)
+print(f"The area affected by the most hurricanes is {most_hit_area} with {hit_count} hits.")
+  
+# 6
+# Calculating the Deadliest Hurricane
+# find highest mortality hurricane and the number of deaths
+def greatest_number_deaths(hurricanes_dict):
+  max_mortality_hurricane = ""
+  max_mortality_count = 0
+  for hurricane in hurricanes_dict:
+    number_of_deaths = hurricanes_dict[hurricane]["Deaths"]
+    if max_mortality_count < number_of_deaths:
+      max_mortality_count = number_of_deaths
+      max_mortality_hurricane = hurricane
+  return max_mortality_hurricane , max_mortality_count
+hurricanes_dict = hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths)
+most_hit_area, hit_count = greatest_number_deaths(hurricanes_dict)
+print(f"The deadliest hurricanes is {most_hit_area} with {hit_count} hits.")
+
+
+# 7
+# Rating Hurricanes by Mortality
+# categorize hurricanes in new dictionary with mortality severity as key
+def group_by_mortality(hurricanes_dict):
+  hurricanes_by_mortality = {0: [], 1: [], 2: [], 3: [], 4: [], 5: []}
+  for hurricane in hurricanes_dict:
+    hurricane_data = hurricanes_dict[hurricane]
+    deaths = hurricane_data["Deaths"]
+    if deaths == 0:
+      hurricanes_by_mortality[0].append(hurricane_data)
+    elif deaths > 0 and deaths <= 100:
+      hurricanes_by_mortality[1].append(hurricane_data)
+    elif deaths > 100 and deaths <= 500:
+      hurricanes_by_mortality[2].append(hurricane_data)
+    elif deaths > 500 and deaths <= 1000:
+      hurricanes_by_mortality[3].append(hurricane_data)
+    elif deaths > 1000 and deaths <= 10000:
+      hurricanes_by_mortality[4].append(hurricane_data)
+    else:
+      hurricanes_by_mortality[5].append(hurricane_data)
+  return hurricanes_by_mortality
+hurricanes_dict = hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths)
+group_by_mortality(hurricanes_dict)
+rated_hurricanes = group_by_mortality(hurricanes_dict)
+print(f"The ratings of hurricanes are {rated_hurricanes}")
+
+# 8 Calculating Hurricane Maximum Damage
+# find highest damage inducing hurricane and its total cost
+def highest_damage_hurricane(hurricanes_dict):
+  max_damage_hurricane = ""
+  max_damage_cost = 0
+  for hurricane in hurricanes_dict:
+    hurricane_data = hurricanes_dict[hurricane]
+    damage = hurricanes_dict[hurricane]["Damage"]
+    if damage != "Damages not recorded" and damage >  max_damage_cost:
+      max_damage_cost = damage
+      max_damage_hurricane = hurricane
+  return max_damage_hurricane, max_damage_cost
+max_damage_hurricane,max_damage_cost = highest_damage_hurricane(hurricanes_dict)
+hurricanes_dict = hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths)
+print(f"The highest damage inducing hurricane is {max_damage_hurricane} and the cost is {max_damage_cost}")
+
+# 9
+# Rating Hurricanes by Damage
+damage_scale = {0: 0,
+                1: 100000000,
+                2: 1000000000,
+                3: 10000000000,
+                4: 50000000000}
+  
+# categorize hurricanes in new dictionary with damage severity as key
+def rating_hurricanes_by_damage(hurricanes_dict):
+  hurricanes_by_damage = {0:[],1:[],2:[],3:[],4:[],5:[]}
+  for hurricane in hurricanes_dict:
+    current_hurricane = hurricanes_dict[hurricane]
+    damage = current_hurricane["Damage"]
+    if damage == "Damages not recorded":
+      hurricanes_by_damage[0].append(current_hurricane)
+    elif isinstance(damage, (int, float)) and damage > 0 and damage <= 100000000:
+      hurricanes_by_damage[1].append(current_hurricane)
+    elif isinstance(damage, (int, float)) and damage > 100000000 and damage <= 1000000000:
+      hurricanes_by_damage[2].append(current_hurricane)
+    elif isinstance(damage, (int, float)) and damage > 1000000000 and damage <= 10000000000:
+      hurricanes_by_damage[3].append(current_hurricane) 
+    elif isinstance(damage, (int, float)) and damage > 50000000000:
+      hurricanes_by_damage[5].append(current_hurricane)
+    else:
+      hurricanes_by_damage[4].append(current_hurricane)
+  return hurricanes_by_damage
+
+rating_hurricanes_by_damage = rating_hurricanes_by_damage(hurricanes_dict)
+hurricanes_dict = hurricane_data(names, months, years, max_sustained_winds, areas_affected, damages_float, deaths) 
+print(f"Rating of hurricanes by the cost of damage is {rating_hurricanes_by_damage}")   
+
+
+    
+    
+
+    
+
